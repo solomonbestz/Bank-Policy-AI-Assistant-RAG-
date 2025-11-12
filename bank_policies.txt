@@ -1,0 +1,9 @@
+Account require maintaining a minimum balance of 7.5 million.
+Customer must provide valid identification and proof of address before opening Account.
+Maximum spend of 200,000 thousand naira on online payment.
+3 Free transfer per week, subsequent transfer attracts extra fees.
+ATM cash withdrawal from other banks attrat a fee of 100 naira.
+Transfer to other banks attracts a fee of 100 naira.
+Accounts inactive for a year would be deactivated and would need reactivation.
+Account users are responsible for protecting their online credentials.
+Daily withdrawal limit depends on types of account, current is 500,000 and savings 100,000
